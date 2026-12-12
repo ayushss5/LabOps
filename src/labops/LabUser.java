@@ -1,9 +1,21 @@
 package labops;
 
 public class LabUser {
-    final int userId;
-    String name;
-    final String department;
+    private final int userId;
+    private String name;
+    private final String department;
+    public String getName(){
+        return name;
+    }
+    public int getID(){
+        return userId;
+    }
+    public String getDepartment(){
+        return department;
+    }
+    public void setName(String name){
+        this.name = name;
+    }
     LabUser(int userId, String name, String department){
         this.userId = userId;
         this.name = name;

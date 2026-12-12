@@ -12,7 +12,17 @@ public class Main {
         e1.displayDetails();
         e2.displayDetails();
         e3.displayDetails();
-        System.out.println(Equipment.totalEquipment);
+        System.out.println(Equipment.getTotal());
+        System.out.println(e1.getName());
+        e1.setName("PowerTranformer");
+        e1.setCat("Mechanical");
+        e1.displayDetails();
+        System.out.println(l1.getID());
+        System.out.println(l1.getName());
+        System.out.println(l1.getDepartment());
+        l1.setName("Cristiano");
+        l1.displayDetails();
+        
 
     }
 

@@ -1,9 +1,28 @@
 package labops;
 public class Equipment{
-     final int equipmentId;
-     String equipmentName;
-     String category;
-     static int totalEquipment;
+      private final int equipmentId;
+      private String equipmentName;
+      private String category;
+      private static int totalEquipment;
+
+      public int getID(){
+         return equipmentId;
+      }
+      public String getName(){
+         return equipmentName;
+      }
+      public void setName(String name){
+         equipmentName = name;
+      }
+      public String getCat(){
+         return category;
+      }
+      public void setCat(String cat){
+         category = cat;
+      }
+      public static int getTotal(){
+         return totalEquipment;
+      }
      
      Equipment(int equipmentId, String equipmentName, String category){
         this.equipmentId = equipmentId;
