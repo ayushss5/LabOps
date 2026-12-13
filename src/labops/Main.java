@@ -22,8 +22,11 @@ public class Main {
         System.out.println(l1.getDepartment());
         l1.setName("Cristiano");
         l1.displayDetails();
-        
 
+        Equipment e10 = new Equipment(50, "Transformer", "Mechanical");
+        Equipment e11 = new Equipment(-5,"Transformer", "Electrical");
+        e11.displayDetails();
+        e10.displayDetails();
     }
 
 }
