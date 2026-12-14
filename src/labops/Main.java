@@ -23,10 +23,27 @@ public class Main {
         l1.setName("Cristiano");
         l1.displayDetails();
 
+        Student s1 = new Student(7069,"Ayush","DS",3);
+        System.out.println(s1.getID());
+        System.out.println(s1.getDepartment());
+        System.out.println(s1.getName());
+        System.out.println(s1.getSemester());
+        s1.setName("Rahul");
+        s1.setSemester(4);
+        System.out.println(s1.getName());
+        System.out.println(s1.getSemester());
+        LabAssistant la1 = new LabAssistant(700,"Mbappe", "DS","Data Science");
+        la1.displayDetails();
+        System.out.println(la1.getAssignedLab());
+        s1.setSemester(9);
+        System.out.println(s1.getSemester());
+
+
         Equipment e10 = new Equipment(50, "Transformer", "Mechanical");
         Equipment e11 = new Equipment(-5,"Transformer", "Electrical");
         e11.displayDetails();
         e10.displayDetails();
+
     }
 
 }
