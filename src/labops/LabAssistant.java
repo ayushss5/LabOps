@@ -11,6 +11,11 @@ public class LabAssistant extends LabUser{
     }
     this.assignedLab = assignedLab;
    }
+   @Override
+   public void displayDetails(){
+    super.displayDetails();
+    System.out.println("Assigned Lab:" + assignedLab);
+   }
    LabAssistant(int userID, String name, String department, String assignedLab){
     super(userID, name, department);
     if(assignedLab==null || assignedLab.isBlank()){

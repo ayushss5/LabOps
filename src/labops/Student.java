@@ -11,6 +11,11 @@ public class Student extends LabUser{
         }
         semester = sem;
     }
+    @Override
+    public void displayDetails(){
+        super.displayDetails();
+        System.out.println("Semester:"+semester);
+    }
     Student(int userID, String name, String department, int semester){
         super(userID,name,department);
         if(semester<=0 || semester>=9){

@@ -28,6 +28,7 @@ public class Main {
         System.out.println(s1.getDepartment());
         System.out.println(s1.getName());
         System.out.println(s1.getSemester());
+        s1.displayDetails();
         s1.setName("Rahul");
         s1.setSemester(4);
         System.out.println(s1.getName());
@@ -43,6 +44,7 @@ public class Main {
         Equipment e11 = new Equipment(-5,"Transformer", "Electrical");
         e11.displayDetails();
         e10.displayDetails();
+
 
     }
 
